@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Heritage - Ram Mandir</title>
+  <!-- Google Model Viewer -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    body { 
+      margin: 0; 
+      background: #111; 
+      color: #fff; 
+      text-align: center; 
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      margin: 20px 0;
+    }
+    model-viewer {
+      width: 90vw;
+      height: 80vh;
+      margin: 20px auto;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <h1>Virtual Heritage - Ayodhya Ram Mandir 3D Model</h1>
+
+  <!-- Load 3D Model -->
+  <model-viewer src="ayodhya_ram_mandir.glb" 
+    alt="3D Model of Ram Mandir"
+    ar 
+    ar-modes="webxr scene-viewer quick-look"
+    auto-rotate 
+    camera-controls
+    shadow-intensity="1">
+  </model-viewer>
+
+  <p>Use mouse/touch to rotate & zoom. On mobile, tap AR icon to view in AR.</p>
+</body>
+</html>
